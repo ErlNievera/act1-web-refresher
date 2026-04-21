@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Refresher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My First Webpage</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<main>
+    <section>
+        <h2>My List</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Form</h2>
+        <form id="myForm">
+            <input type="text" id="name" placeholder="Enter name">
+            <input type="email" id="email" placeholder="Enter email">
+            <button type="submit">Submit</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+    <section>
+        <h2>JavaScript Demo</h2>
+        <p id="text">Original Text</p>
+        <button onclick="changeText()">Change Text</button>
+
+        <h3>Counter</h3>
+        <p id="count">0</p>
+        <button onclick="increment()">Increase</button>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 My Website</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
